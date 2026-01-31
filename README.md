@@ -4,25 +4,31 @@
 
 这是一个基于 Spring Boot + Vue 3 的全栈智能植物云图库系统，名为 "智能植物云图库"。该项目专注于植物图片管理和 AI 辅助植物疾病诊断功能，支持多用户协作、图片分类管理、空间隔离等功能。
 
-![image-20260131214403105](C:\Users\Lenovo\AppData\Roaming\Typora\typora-user-images\image-20260131214403105.png)
+<img width="940" height="476" alt="image" src="https://github.com/user-attachments/assets/b1d1f938-2ce2-4c4a-b83b-78546a0dd37a" />
 
-![image-20260131214437370](C:\Users\Lenovo\AppData\Roaming\Typora\typora-user-images\image-20260131214437370.png)
 
-![image-20260131214506267](C:\Users\Lenovo\AppData\Roaming\Typora\typora-user-images\image-20260131214506267.png)
+<img width="940" height="522" alt="image" src="https://github.com/user-attachments/assets/bca97190-6ad9-4f3c-8869-212843bf28da" />
 
+
+<img width="936" height="469" alt="image" src="https://github.com/user-attachments/assets/e08626eb-d6d2-441c-a85e-24bca0234120" />
 ## 技术架构
 
-![image-20260131214742942](C:\Users\Lenovo\AppData\Roaming\Typora\typora-user-images\image-20260131214742942.png)
+<img width="894" height="535" alt="image" src="https://github.com/user-attachments/assets/73bb3738-d704-4c4f-8902-bb1865603863" />
 
-![image-20260131214843117](C:\Users\Lenovo\AppData\Roaming\Typora\typora-user-images\image-20260131214843117.png)
+
+<img width="898" height="588" alt="image" src="https://github.com/user-attachments/assets/8edfdfdd-2e27-437a-8d3f-e9a9b571ea97" />
+
 
 ### 模型训练结果
 
-![results](E:\python\workspace\PlantDiseaseIdentification\ultralytics-main\runs\plant_disease_result\results.png)
+<img width="1200" height="1200" alt="results" src="https://github.com/user-attachments/assets/3ded52c5-1316-43ec-a611-b69061ddefda" />
 
-![confusion_matrix](E:\python\workspace\PlantDiseaseIdentification\ultralytics-main\runs\plant_disease_result\confusion_matrix.png)
 
-![confusion_matrix_normalized](E:\python\workspace\PlantDiseaseIdentification\ultralytics-main\runs\plant_disease_result\confusion_matrix_normalized.png)
+<img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/44d10008-1348-4764-b568-b1cf676430e4" />
+
+
+<img width="3000" height="2250" alt="confusion_matrix_normalized" src="https://github.com/user-attachments/assets/84eb4787-2923-4b75-a528-11f6ad1df0a9" />
+
 
 ### 后端技术栈
 
