@@ -1,0 +1,257 @@
+{
+  "Apple___Apple_scab": {
+    "cn": "苹果黑星病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 冬季清园，清除落叶病枝；3. 合理修剪，保持通风透光；4. 避免过度密植。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施70%甲基托布津800倍液；2. 或使用80%代森锰锌600倍液；3. 每7-10天喷一次，连续2-3次。", "priority": 1}
+    ]
+  },
+  "Apple___Black_rot": {
+    "cn": "苹果黑腐病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 冬季清园，清除病枝病叶；2. 加强树体管理，提高抗病能力；3. 合理修剪，保持通风透光。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期可用70%甲基托布津可湿性粉剂800倍液；2. 或使用50%多菌灵可湿性粉剂600倍液；3. 每10-15天喷一次。", "priority": 1}
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "cn": "苹果雪松锈病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 避免在苹果园附近种植柏树等转主寄主；2. 清除附近的柏树锈病菌源；3. 加强果园管理，提高树体抗病力。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 春季萌芽前喷施3-5波美度石硫合剂；2. 发病期可用15%三唑酮可湿性粉剂1500倍液；3. 或使用25%腈菌唑乳油3000倍液。", "priority": 1}
+    ]
+  },
+  "Apple___healthy": {
+    "cn": "苹果健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持当前的管理方式，定期浇水施肥，注意通风和光照。", "priority": 3}
+    ]
+  },
+  "Blueberry___healthy": {
+    "cn": "蓝莓健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持酸性土壤环境，适量浇水，避免积水。", "priority": 3}
+    ]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "cn": "樱桃白粉病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 加强通风透光；2. 合理修剪，降低湿度；3. 增施磷钾肥，提高抗病力。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施15%三唑酮可湿性粉剂1000倍液；2. 或使用25%腈菌唑乳油2000倍液；3. 每7天喷一次，连续2-3次。", "priority": 1}
+    ]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "cn": "樱桃健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，注意保持土壤排水良好，适时修剪。", "priority": 3}
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "cn": "玉米灰斑病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 实行轮作；3. 深翻土壤，减少菌源；4. 合理密植。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施50%多菌灵可湿性粉剂500倍液；2. 或使用70%代森锰锌可湿性粉剂400倍液；3. 每7-10天喷一次。", "priority": 1}
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "cn": "玉米普通锈病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 合理密植；3. 增施磷钾肥，提高抗病能力；4. 及时清除田间杂草。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期可用25%三唑酮可湿性粉剂1000倍液；2. 或使用12.5%烯唑醇可湿性粉剂2000倍液；3. 每7-10天喷一次。", "priority": 1}
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "cn": "玉米大斑病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 合理轮作；3. 及时清除病残体；4. 适当增施钾肥。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施50%多菌灵可湿性粉剂500倍液；2. 或使用75%百菌清可湿性粉剂500倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "cn": "玉米健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持良好的田间管理，注意水肥管理。", "priority": 3}
+    ]
+  },
+  "Grape___Black_rot": {
+    "cn": "葡萄黑腐病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 冬季彻底清园；2. 合理修剪，改善通风透光；3. 雨后及时排水；4. 套袋保护果实。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施80%代森锰锌可湿性粉剂600倍液；2. 或使用50%多菌灵可湿性粉剂500倍液；3. 每10天喷一次。", "priority": 1}
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "cn": "葡萄黑麻疹病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择健康苗木；2. 避免修剪伤口过大；3. 伤口涂抹保护剂；4. 加强树体营养管理。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 刮除病斑，涂抹杀菌剂；2. 注射杀菌剂治疗；3. 严重时考虑更新树体。", "priority": 1}
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "cn": "葡萄叶枯病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 加强栽培管理；2. 合理施肥；3. 保持通风透光；4. 及时清除病叶。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施75%百菌清可湿性粉剂600倍液；2. 或使用50%福美双可湿性粉剂500倍液。", "priority": 1}
+    ]
+  },
+  "Grape___healthy": {
+    "cn": "葡萄健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持良好的架式管理和水肥管理。", "priority": 3}
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "cn": "柑橘黄龙病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 使用无病苗木；2. 防治柑橘木虱；3. 加强检疫，及时发现清除病株；4. 加强栽培管理。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 目前无有效治疗方法；2. 发现病树应及时挖除销毁；3. 重点做好木虱防治工作；4. 可尝试注射抗生素延缓病情。", "priority": 1}
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "cn": "桃细菌性穿孔病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 加强栽培管理；3. 合理修剪，保持通风；4. 避免机械损伤。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施72%农用链霉素可湿性粉剂3000倍液；2. 或使用77%氢氧化铜可湿性粉剂500倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Peach___healthy": {
+    "cn": "桃健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，注意适时修剪和疏果，保持树形良好。", "priority": 3}
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "cn": "甜椒细菌性斑点病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 种子消毒处理；2. 与非茄科作物轮作；3. 避免过度浇水；4. 加强通风。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施72%农用链霉素可湿性粉剂4000倍液；2. 或使用77%氢氧化铜可湿性粉剂500倍液；3. 每5-7天喷一次。", "priority": 1}
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "cn": "甜椒健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持适宜的温湿度环境。", "priority": 3}
+    ]
+  },
+  "Potato___Early_blight": {
+    "cn": "马铃薯早疫病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 实行轮作；3. 加强田间管理；4. 适时培土。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施75%百菌清可湿性粉剂600倍液；2. 或使用64%杀毒矾可湿性粉剂500倍液；3. 每7-10天喷一次。", "priority": 1}
+    ]
+  },
+  "Potato___Late_blight": {
+    "cn": "马铃薯晚疫病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 使用健康种薯；3. 高畦栽培，及时排水；4. 避免过度灌溉。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施72%霜脲·锰锌可湿性粉剂600倍液；2. 或使用58%甲霜·锰锌可湿性粉剂500倍液；3. 每5-7天喷一次。", "priority": 1}
+    ]
+  },
+  "Potato___healthy": {
+    "cn": "马铃薯健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持良好的栽培管理，注意培土和排水。", "priority": 3}
+    ]
+  },
+  "Raspberry___healthy": {
+    "cn": "树莓健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，注意保持土壤排水良好，适时修剪老枝。", "priority": 3}
+    ]
+  },
+  "Soybean___healthy": {
+    "cn": "大豆健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持良好的田间管理。", "priority": 3}
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "cn": "南瓜白粉病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 合理密植，保持通风；3. 避免过度施用氮肥；4. 及时清除病叶。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施15%三唑酮可湿性粉剂1500倍液；2. 或使用25%腈菌唑乳油3000倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "cn": "草莓叶焦病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择健康种苗；2. 合理密植；3. 加强通风透光；4. 避免过度浇水。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施75%百菌清可湿性粉剂600倍液；2. 或使用70%甲基托布津可湿性粉剂800倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Strawberry___healthy": {
+    "cn": "草莓健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，注意及时摘除老叶和匍匐茎，保持通风。", "priority": 3}
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "cn": "番茄细菌性斑点病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 种子消毒；2. 与非茄科作物轮作；3. 避免连作；4. 控制田间湿度。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施72%农用链霉素可湿性粉剂4000倍液；2. 或使用77%氢氧化铜可湿性粉剂500倍液；3. 每5-7天喷一次。", "priority": 1}
+    ]
+  },
+  "Tomato___Early_blight": {
+    "cn": "番茄早疫病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 轮作倒茬，避免连作；3. 合理密植，保持通风透光；4. 及时清除病叶病果。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期可用75%百菌清可湿性粉剂600倍液喷雾；2. 或使用50%多菌灵可湿性粉剂500倍液；3. 每7-10天喷一次，连续2-3次。", "priority": 1},
+      {"type": "management", "title": "管理建议", "content": "加强田间管理，控制湿度，避免过度浇水，及时摘除病叶。", "priority": 2}
+    ]
+  },
+  "Tomato___Late_blight": {
+    "cn": "番茄晚疫病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 避免在低洼地种植；3. 合理密植，保持通风；4. 避免过度浇水。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期可用72%霜脲·锰锌可湿性粉剂600倍液；2. 或使用58%甲霜·锰锌可湿性粉剂500倍液；3. 每5-7天喷一次，连续2-3次。", "priority": 1}
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "cn": "番茄叶霉病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 加强通风，降低湿度；2. 合理密植；3. 避免叶面积水；4. 及时清除病叶。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施50%多菌灵可湿性粉剂500倍液；2. 或使用75%百菌清可湿性粉剂600倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "cn": "番茄斑枯病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 种子消毒处理；3. 实行轮作；4. 及时清除病残体。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施75%百菌清可湿性粉剂600倍液；2. 或使用70%代森锰锌可湿性粉剂400倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "cn": "番茄红蜘蛛",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 保持田间湿度；2. 清除杂草；3. 合理施肥，避免氮肥过量；4. 保护利用天敌。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发生初期喷施1.8%阿维菌素乳油3000倍液；2. 或使用73%克螨特乳油2000倍液；3. 注意叶背喷药。", "priority": 1}
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "cn": "番茄靶斑病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 加强通风透光；2. 合理密植；3. 控制田间湿度；4. 及时清除病叶。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 发病初期喷施50%异菌脲可湿性粉剂1000倍液；2. 或使用40%嘧霉胺悬浮剂800倍液；3. 每7天喷一次。", "priority": 1}
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "cn": "番茄黄化曲叶病毒病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 选择抗病品种；2. 防治烟粉虱传毒媒介；3. 使用防虫网；4. 及时清除病株。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 病毒病无特效药治疗；2. 重点防治烟粉虱：使用25%噻嗪酮可湿性粉剂1000倍液；3. 或使用10%吡虫啉可湿性粉剂2000倍液。", "priority": 1}
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "cn": "番茄花叶病毒病",
+    "suggestions": [
+      {"type": "prevention", "title": "预防措施", "content": "1. 种子消毒处理；2. 育苗期防蚜；3. 田间操作避免接触传毒；4. 及时清除病株。", "priority": 1},
+      {"type": "treatment", "title": "治疗方法", "content": "1. 病毒病无特效药治疗；2. 可喷施病毒抑制剂如病毒A；3. 重点做好蚜虫防治；4. 增施磷钾肥提高抗病力。", "priority": 1}
+    ]
+  },
+  "Tomato___healthy": {
+    "cn": "番茄健康",
+    "suggestions": [
+      {"type": "prevention", "title": "保持健康", "content": "植物状态良好，继续保持良好的栽培管理，定期浇水施肥，注意通风和光照。", "priority": 3}
+    ]
+  }
+}
